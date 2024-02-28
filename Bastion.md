@@ -12,3 +12,5 @@ Hola! Mi nombre es Juan Felipe Briñez Gómez, tengo 20 años y estoy en sexto s
 
 Hola, yo soy Andrés Felipe Velez Echeverry, estudiante de Ingeniería de Sistemas en la Universidad Javeriana, mis tecnologías favoritas son React (Next.js), NodeJs. Mi hobbie favorito es jugar baloncesto.
 Soy Laura Rodríguez, tengo 21 años, estoy en 6 semestre de ingeniería de sistemas y me gusta muchísimo la música sobre todo el pop siento que me relaja muchísimo y me gusta hacer cualquier tipo de deporte
+
+Soy Laura Rodríguez, tengo 21 años, estoy en 6 semestre de ingeniería de sistemas y me gusta muchísimo la música sobre todo el pop siento que me relaja muchísimo y me gusta hacer cualquier tipo de deporte
