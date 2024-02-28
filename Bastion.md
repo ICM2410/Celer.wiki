@@ -1,0 +1,1 @@
+Bastion es un grupo conformado por Andres Velez, Juan Briñez, Gabriel Negrin y Laura Hernandez, cuyo concepto es el de la seguridad como un “bastión”, que proteja de los ataques a tu informacion, y tú tranquilidad
