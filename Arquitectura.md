@@ -1,0 +1,1 @@
+![casos de uso](https://github.com/ICM2410/Celer/blob/main/Wikimagen/caos_uso.jpeg)
