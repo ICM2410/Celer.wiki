@@ -4,4 +4,4 @@ Casos de uso del projecto
 
 Diagrama de clases del projecto
 
-![diagrama de clases](https://github.com/ICM2410/Celer/blob/main/Wikimagen/diagrama_clases.jpeg)
+![diagrama de clases](https://github.com/ICM2410/Celer/blob/main/Wikimagen/diagrma.png)
