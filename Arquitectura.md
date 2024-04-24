@@ -1,6 +1,6 @@
 Casos de uso del projecto
 
-![casos de uso](https://github.com/ICM2410/Celer/blob/main/Wikimagen/caos_uso(1).png)
+![casos de uso](https://github.com/ICM2410/Celer/blob/main/Wikimagen/caos_uso%20(1).png)
 
 Diagrama de clases del projecto
 
