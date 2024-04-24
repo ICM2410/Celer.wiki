@@ -1,3 +1,3 @@
-Para ver las pantallas por favor acceder a:
+A continuación el diseño de las pantallas:
 
-![Pantallas](https://github.com/ICM2410/Celer/blob/main/Wikimagen/Pantallas.pdf)
+![pantalla](https://github.com/ICM2410/Celer/blob/main/Wikimagen/pantallas.pdf)
